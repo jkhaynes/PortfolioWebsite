@@ -58,7 +58,6 @@ This project follows the shared workflow in `~/source/repos/home/docs/workflow.m
 
 Particular to this project:
 
-- The constitution's process rules that name Spec Kit or Superpowers are retired; the shared workflow replaces them. Its engineering rules still apply.
 - Mockups: a feature with new or changed UI gets a mockup on a claude.ai Design canvas in place of `/prototype`. The spec waits for the owner's explicit approval, recorded in `specs/NNN-*/mockup.md` (canvas link, an `Approved: YYYY-MM-DD` line, what was approved), with a copy of the canvas files in `specs/NNN-*/mockup/`.
 - Feature numbers continue the PRD roadmap, from 024.
 - Tests in a worktree use their own port: `$env:E2E_PORT = "3024"` in PowerShell before `npm run test:e2e` or `./scripts/check.sh`, so Playwright never reuses another checkout's server on 3010.
