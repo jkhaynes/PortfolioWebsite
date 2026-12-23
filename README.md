@@ -21,10 +21,10 @@ Format check, lint, build, then Playwright tests against the build: the same scr
 
 ## How work gets done
 
-New features are designed with Spec Kit and built with Superpowers, each in its own git worktree, then reviewed by the review panel and merged through a pull request with green CI. `CLAUDE.md` has the steps, `docs/ai-workflow.html` shows the whole flow as one diagram, and `docs/worktrees.md` covers working in worktrees. Product scope and the roadmap live in `docs/prd.md`.
+Features are planned and built with Matt Pocock's skills, each in its own git worktree, then reviewed by the review panel and merged through a pull request with green CI. `CLAUDE.md` has the details. Product scope and the roadmap live in `docs/prd.md`.
 
 To watch every feature in flight:
 
 ```bash
-python3 scripts/dashboard.py --open
+python ~/source/repos/home/scripts/dashboard.py --open
 ```

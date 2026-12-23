@@ -100,13 +100,13 @@ Anchor-based in-page navigation allows jumping directly to key sections (at mini
 
 ## 12. Development Model
 
-Since 2026-10-20 the site follows the project-template workflow described in `CLAUDE.md` (Workflow) and drawn in `docs/ai-workflow.html`:
+The site follows the workflow described in `CLAUDE.md` (Workflow):
 
-- **Features** are designed with Spec Kit in `specs/NNN-feature-name/` (spec.md, plan.md, tasks.md) and built with Superpowers in their own worktree, `.worktrees/NNN-feature-name` on branch `NNN-feature-name` off `main` (`docs/worktrees.md`). Numbering continues from this roadmap: the next new feature is 024.
-- **Small changes** (bug fixes, copy tweaks, refactors) skip Spec Kit and go straight to Superpowers on a short-lived branch off `main`.
+- **Features** are planned in `specs/NNN-feature-name/` (spec.md and tickets in `issues/`) and built in their own worktree, `.worktrees/NNN-feature-name` on branch `NNN-feature-name` off `main`. Numbering continues from this roadmap: the next new feature is 024.
+- **Small changes** (bug fixes, copy tweaks, refactors) skip the spec and go on a short-lived branch off `main`.
 - **Every change** passes `./scripts/check.sh`, goes through a PR with green CI, and merges into `main`, which Vercel deploys to production.
 
-Features 1 to 23 were built under the earlier flow (`feature/<slug>` branches, plans in `.project-plans/` and `docs/superpowers/`); those files stay as history.
+Features 1 to 23 were built under the earlier flow (`feature/<slug>` branches, plans in `.project-plans/` and `docs/superpowers/`); those files stay as history. Feature 024 was designed with Spec Kit and built with Superpowers, both since retired.
 
 ## 13. Roadmap
 

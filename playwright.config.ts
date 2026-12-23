@@ -1,7 +1,7 @@
 import { defineConfig, devices } from "@playwright/test";
 
 // E2E_PORT lets a worktree test on its own port, so it never reuses another
-// checkout's server on the default 3010 (docs/worktrees.md).
+// checkout's server on the default 3010 (CLAUDE.md, Workflow).
 const port = process.env.E2E_PORT ?? "3010";
 const baseURL = `http://127.0.0.1:${port}`;
 
